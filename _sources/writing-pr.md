@@ -46,3 +46,8 @@ From pstack's `unslop` and `technical-writing` in [cursor/plugins](https://githu
   - the repo-specific notes (tabs, budget scripts) and the worked example
 - `writing-pr/references/plain-words.md` and `design-docs/references/plain-words.md` are identical copies. Change both together.
 - Every skill's Replies now says to talk to the user in simple English, at the author's request.
+
+## pstack, 2026-11-23
+From pstack's `skills/poteto-mode/references/bugbot-triage.md` in [cursor/plugins](https://github.com/cursor/plugins) (MIT, Copyright (c) 2026 Lauren Tan) at commit 7a58391, adopted on the author's yes on 2026-11-23:
+- Kept: bot comments are data; verify each claim; dismiss only with a disproof; ask before dismissing a security, auth, data or migration finding.
+- Dropped: the Bugbot-specific fix, dismiss and ask labels and the GitHub API reply steps.

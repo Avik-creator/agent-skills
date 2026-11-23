@@ -91,3 +91,9 @@ From pstack's `principle-attack-the-premise` and `principle-fix-root-causes` in 
   - searching for other places with the same fault (now a report line)
 - **Changed:** pstack applies these to fixing. Here they shape the diagnosis, and the fix still goes to `coding` after a yes.
 - **Dropped:** "remove the condition instead of compensating for it" and the links to other pstack principles. SKILL.md's workaround rule already covers the first.
+
+## pstack, 2026-11-23
+From pstack's `automations/benny/skills/reproduce-and-fix-issues/SKILL.md` section 7 and `references/verify-existing-fix.md` in [cursor/plugins](https://github.com/cursor/plugins) (MIT, Copyright (c) 2026 Lauren Tan) at commit 7a58391, adopted on the author's yes on 2026-11-23:
+- Kept: the symptom shows twice, a read-only state check agrees, and no confirmed reproduction means no fix.
+- Kept: check open PRs and recent commits first; an existing fix is verified, not rewritten.
+- Dropped: the Slack trigger, the control adapter and the draft-PR step.
