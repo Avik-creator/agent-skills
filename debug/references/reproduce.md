@@ -35,6 +35,12 @@ Fix each of these in the scratch reproduction so it fails the same way every run
 
 Then run the reproduction several times and confirm every run gives the same result. The test that keeps this pinned is written later with `testing` (its unit.md covers fake timers).
 
+## When it counts as reproduced
+- The symptom that tells this bug apart shows on two independent attempts.
+- A read-only check of the state agrees: a query, a log line, a file read. Inspection may confirm the state, never set it up. Why: state you set up proves your setup, not the bug.
+- One sighting, a screenshot, or a plausible reading of the code is not a reproduction.
+- Without this, propose no fix. Report what was tried, as in "Not reproduced" below.
+
 ## When it won't reproduce
 Do not close it as "can't reproduce" and do not call it flaky yet. Find which case it is:
 
