@@ -34,6 +34,7 @@ Route the request to the fewest skills that do it, then follow those skills. Thi
 | A throwaway prototype to answer one design question | `prototype` |
 | Auth, input, uploads, secrets, a scanner finding, a threat model | `security` |
 | Logs, metrics, traces, alerts, an SLO, a slow endpoint | `observability` |
+| Slow or memory-hungry code, profiling, a benchmark, a before-and-after speedup | `performance` |
 | SQL, schema, migrations, transactions, pooling | `database` |
 | Prove a change works in the real app, or set up verification for a repo | `prove` |
 | Drive a real browser or app to check something | `automation` |
@@ -58,7 +59,7 @@ Run the stages in order. Each skill's own stops still hold. Pause for the user's
 - **Release:** `review`, then `ship`. Ship's done gate, its interview, and `writing-pr` for the description all run inside `ship`. A migration follows `database` and ship's deploy notes.
 - **Cleanup:** `refactor`, which applies each approved step through `coding`.
 - **Design:** `design-docs` for the system design, then a spec in `design-docs` if one is still needed, then `coding` after approval. `prototype` first when one question needs trying before deciding.
-- **Slow:** `observability` measures it first. `database` for a slow query. Then `coding` for the change the measurement points to.
+- **Slow:** `observability` finds which endpoint or job is slow in production. `database` for a slow query. `performance` for slow or memory-hungry code: it benchmarks, profiles and removes the waste. Then `coding` for the change.
 - **Live incident:** `debug`, reading production only. A mitigation is a proposal for the user. The fix then follows the bug chain.
 
 ## Limits that hold across chains
