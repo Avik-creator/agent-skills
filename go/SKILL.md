@@ -65,3 +65,5 @@ Read only the file the task needs.
 | [testing.md](references/testing.md) | writing tests, examples, fuzz or benchmarks, timing-dependent tests, testify in an existing repo, reading coverage |
 | [modules-and-tools.md](references/modules-and-tools.md) | go.mod, adding or upgrading a dependency, vulnerability checks, gopls, golangci-lint, deadcode, moving or renaming code between packages |
 | [toolchain.md](references/toolchain.md) | upgrading the `go` line or toolchain, GODEBUG, or using an API from a recent release |
+
+For slow or memory-hungry Go code, load the `performance` skill, where installed; its `references/go.md` has the pprof commands and Go traps.
